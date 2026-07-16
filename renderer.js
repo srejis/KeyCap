@@ -18,10 +18,10 @@
     const fragment = template.content.cloneNode(true);
     const scene = fragment.querySelector('.key-scene');
     const button = fragment.querySelector('.keycap');
-    const keyLabel = fragment.querySelector('.keycap-label');
+    const keyContent = fragment.querySelector('.keycap-content');
 
     button.setAttribute('aria-label', `${label} 키`);
-    keyLabel.textContent = label;
+    keyContent.textContent = label;
 
     button.addEventListener('mousedown', (event) => {
       if (event.button !== 0) {
@@ -57,4 +57,3 @@
     }
   });
 })();
-

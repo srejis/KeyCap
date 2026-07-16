@@ -17,7 +17,6 @@
 
     <template id="keycap-template">
       <div class="key-scene">
-        <span class="ground-shadow" aria-hidden="true"></span>
         <span class="key-base" aria-hidden="true">
           <span class="switch-stem"></span>
         </span>
@@ -26,8 +25,9 @@
             <span class="keycap-face keycap-left"></span>
             <span class="keycap-face keycap-right"></span>
             <span class="keycap-face keycap-front"></span>
-            <span class="keycap-face keycap-top"></span>
-            <span class="keycap-label"></span>
+            <span class="keycap-top">
+              <span class="keycap-content"></span>
+            </span>
           </span>
         </button>
       </div>
@@ -37,4 +37,3 @@
     <script src="renderer.js"></script>
   </body>
 </html>
-
