@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; media-src 'self'; img-src 'self' data:"
+    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyCap</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-label="키캡 사운드">
+      <div id="key-group" class="key-group" aria-label="A, S, D 키캡"></div>
+    </main>
+
+    <template id="keycap-template">
+      <div class="key-scene">
+        <span class="ground-shadow" aria-hidden="true"></span>
+        <span class="key-base" aria-hidden="true">
+          <span class="switch-stem"></span>
+        </span>
+        <button class="keycap" type="button" tabindex="-1">
+          <span class="keycap-body" aria-hidden="true">
+            <span class="keycap-face keycap-left"></span>
+            <span class="keycap-face keycap-right"></span>
+            <span class="keycap-face keycap-front"></span>
+            <span class="keycap-face keycap-top"></span>
+            <span class="keycap-label"></span>
+          </span>
+        </button>
+      </div>
+    </template>
+
+    <script src="sound-service.js"></script>
+    <script src="renderer.js"></script>
+  </body>
+</html>
+

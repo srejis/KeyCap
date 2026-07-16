@@ -1,0 +1,37 @@
+{
+  "name": "keycap",
+  "version": "1.0.0",
+  "description": "세 개의 키캡과 고정 키보드 소리를 제공하는 최소 Electron 데스크톱 앱",
+  "main": "main.js",
+  "author": "srejis",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --dir"
+  },
+  "devDependencies": {
+    "electron": "43.1.1",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.srejis.keycap",
+    "productName": "KeyCap",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "styles.css",
+      "renderer.js",
+      "sound-service.js",
+      "소스/청축/1.wav",
+      "package.json"
+    ],
+    "win": {
+      "target": "dir"
+    }
+  }
+}
+
